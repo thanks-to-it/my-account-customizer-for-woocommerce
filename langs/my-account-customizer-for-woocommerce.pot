@@ -1,15 +1,15 @@
-# Copyright (C) 2025 Algoritmika Ltd
+# Copyright (C) 2026 Algoritmika Ltd
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: My Account Customizer for WooCommerce 2.0.0\n"
+"Project-Id-Version: My Account Customizer for WooCommerce 2.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/my-account-customizer-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-06-08T15:22:00+00:00\n"
+"POT-Creation-Date: 2026-12-10T10:44:53+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: my-account-customizer-for-woocommerce\n"
@@ -40,398 +40,398 @@ msgid "https://profiles.wordpress.org/algoritmika/"
 msgstr ""
 
 #. Translators: %s: Field ID.
-#: includes/class-alg-wc-mac-fields.php:135
-#: includes/settings/class-alg-wc-mac-settings-fields.php:71
-#: includes/settings/class-alg-wc-mac-settings-fields.php:108
+#: includes/class-alg-wc-mac-fields.php:140
+#: includes/settings/class-alg-wc-mac-settings-fields.php:82
+#: includes/settings/class-alg-wc-mac-settings-fields.php:122
 msgid "Field %s"
 msgstr ""
 
-#: includes/class-alg-wc-mac-fields.php:202
+#: includes/class-alg-wc-mac-fields.php:218
 msgid "(required)"
 msgstr ""
 
-#: includes/class-alg-wc-mac-fields.php:321
-#: includes/class-alg-wc-mac-fields.php:433
-#: includes/class-alg-wc-mac-fields.php:471
+#: includes/class-alg-wc-mac-fields.php:341
+#: includes/class-alg-wc-mac-fields.php:465
+#: includes/class-alg-wc-mac-fields.php:506
 msgid "Invalid nonce."
 msgstr ""
 
-#: includes/class-alg-wc-mac-fields.php:397
-#: includes/settings/class-alg-wc-mac-settings-fields.php:160
+#: includes/class-alg-wc-mac-fields.php:427
+#: includes/settings/class-alg-wc-mac-settings-fields.php:175
 msgid "Extra Profile Fields"
 msgstr ""
 
 #. Translators: %s: Field title.
-#: includes/class-alg-wc-mac-fields.php:484
+#: includes/class-alg-wc-mac-fields.php:519
 msgid "<strong>ERROR</strong>: \"%s\" is required."
 msgstr ""
 
-#: includes/class-alg-wc-mac-shortcodes.php:59
-#: includes/settings/class-alg-wc-mac-settings-fields.php:128
+#: includes/class-alg-wc-mac-shortcodes.php:69
+#: includes/settings/class-alg-wc-mac-settings-fields.php:142
 msgid "Date"
 msgstr ""
 
-#: includes/class-alg-wc-mac-shortcodes.php:60
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:198
+#: includes/class-alg-wc-mac-shortcodes.php:70
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:208
 msgid "Content"
 msgstr ""
 
-#: includes/class-alg-wc-mac-shortcodes.php:65
+#: includes/class-alg-wc-mac-shortcodes.php:75
 msgid "No comments found."
 msgstr ""
 
-#: includes/class-alg-wc-mac-shortcodes.php:68
+#: includes/class-alg-wc-mac-shortcodes.php:78
 msgid "Approved"
 msgstr ""
 
-#: includes/class-alg-wc-mac-shortcodes.php:69
+#: includes/class-alg-wc-mac-shortcodes.php:79
 msgid "Unapproved"
 msgstr ""
 
 #. Translators: %s: Tab ID.
-#: includes/class-alg-wc-mac-tabs.php:93
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:128
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:158
+#: includes/class-alg-wc-mac-tabs.php:104
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:138
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:168
 msgid "Tab %s"
 msgstr ""
 
-#: includes/class-alg-wc-mac.php:176
+#: includes/class-alg-wc-mac.php:189
 msgid "Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:25
-#: includes/settings/class-alg-wc-mac-settings-fields.php:47
-#: includes/settings/class-alg-wc-mac-settings-general.php:47
+#: includes/settings/class-alg-wc-mac-settings-fields.php:33
+#: includes/settings/class-alg-wc-mac-settings-fields.php:54
+#: includes/settings/class-alg-wc-mac-settings-general.php:56
 msgid "Fields"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:41
+#: includes/settings/class-alg-wc-mac-settings-fields.php:48
 msgid "Fields Options"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:42
-#: includes/settings/class-alg-wc-mac-settings-general.php:48
+#: includes/settings/class-alg-wc-mac-settings-fields.php:49
+#: includes/settings/class-alg-wc-mac-settings-general.php:60
 msgid "Adds custom fields to the \"My account > Account details\" tab in frontend, and to the user profile page in backend."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:48
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:105
+#: includes/settings/class-alg-wc-mac-settings-fields.php:55
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:111
 msgid "Enable section"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:54
+#: includes/settings/class-alg-wc-mac-settings-fields.php:61
 msgid "Total fields"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:78
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:135
+#: includes/settings/class-alg-wc-mac-settings-fields.php:89
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:145
 msgid "Enable/Disable"
 msgstr ""
 
 #. Translators: %s: Field ID.
-#: includes/settings/class-alg-wc-mac-settings-fields.php:81
+#: includes/settings/class-alg-wc-mac-settings-fields.php:92
 msgid "Enable field %s"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:89
+#: includes/settings/class-alg-wc-mac-settings-fields.php:100
 msgid "Required/Optional"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:90
+#: includes/settings/class-alg-wc-mac-settings-fields.php:101
 msgid "Required"
 msgstr ""
 
 #. Translators: %s: Type list.
-#: includes/settings/class-alg-wc-mac-settings-fields.php:93
+#: includes/settings/class-alg-wc-mac-settings-fields.php:104
 msgid "Not applicable to the %s types."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:95
-#: includes/settings/class-alg-wc-mac-settings-fields.php:104
-#: includes/settings/class-alg-wc-mac-settings-fields.php:140
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:146
+#: includes/settings/class-alg-wc-mac-settings-fields.php:108
+#: includes/settings/class-alg-wc-mac-settings-fields.php:118
+#: includes/settings/class-alg-wc-mac-settings-fields.php:154
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:156
 msgid "Title"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:96
-#: includes/settings/class-alg-wc-mac-settings-fields.php:178
+#: includes/settings/class-alg-wc-mac-settings-fields.php:109
+#: includes/settings/class-alg-wc-mac-settings-fields.php:195
 msgid "Gravatar"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:114
-#: includes/settings/class-alg-wc-mac-settings-fields.php:179
-#: includes/settings/class-alg-wc-mac-settings-general.php:43
+#: includes/settings/class-alg-wc-mac-settings-fields.php:128
+#: includes/settings/class-alg-wc-mac-settings-fields.php:196
+#: includes/settings/class-alg-wc-mac-settings-general.php:50
 msgid "Description"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:121
+#: includes/settings/class-alg-wc-mac-settings-fields.php:135
 msgid "Type"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:127
+#: includes/settings/class-alg-wc-mac-settings-fields.php:141
 msgid "Color"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:129
+#: includes/settings/class-alg-wc-mac-settings-fields.php:143
 msgid "Email"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:130
+#: includes/settings/class-alg-wc-mac-settings-fields.php:144
 msgid "Month"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:131
+#: includes/settings/class-alg-wc-mac-settings-fields.php:145
 msgid "Number"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:132
+#: includes/settings/class-alg-wc-mac-settings-fields.php:146
 msgid "Password"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:133
+#: includes/settings/class-alg-wc-mac-settings-fields.php:147
 msgid "Range"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:134
+#: includes/settings/class-alg-wc-mac-settings-fields.php:148
 msgid "Tel"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:135
+#: includes/settings/class-alg-wc-mac-settings-fields.php:149
 msgid "Text"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:136
+#: includes/settings/class-alg-wc-mac-settings-fields.php:150
 msgid "Time"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:137
+#: includes/settings/class-alg-wc-mac-settings-fields.php:151
 msgid "URL"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:138
+#: includes/settings/class-alg-wc-mac-settings-fields.php:152
 msgid "Week"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:139
+#: includes/settings/class-alg-wc-mac-settings-fields.php:153
 msgid "Gravatar (Profile Picture)"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:152
+#: includes/settings/class-alg-wc-mac-settings-fields.php:167
 msgid "Admin Options"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:157
+#: includes/settings/class-alg-wc-mac-settings-fields.php:172
 msgid "Section title"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:158
+#: includes/settings/class-alg-wc-mac-settings-fields.php:173
 msgid "Fields section title in backend."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:171
+#: includes/settings/class-alg-wc-mac-settings-fields.php:186
 msgid "Notes"
 msgstr ""
 
 #. Translators: %1$s: Type name, %2$s: Option name, %3$s: Description example.
-#: includes/settings/class-alg-wc-mac-settings-fields.php:177
+#: includes/settings/class-alg-wc-mac-settings-fields.php:194
 msgid "As \"%1$s\" type is not editable on frontend, we suggest adding something like this to the \"%2$s\": %3$s."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-fields.php:183
+#: includes/settings/class-alg-wc-mac-settings-fields.php:200
 msgid "You can change your profile picture on Gravatar"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:25
+#: includes/settings/class-alg-wc-mac-settings-general.php:33
 msgid "General"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:39
+#: includes/settings/class-alg-wc-mac-settings-general.php:46
 msgid "Sections"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:42
+#: includes/settings/class-alg-wc-mac-settings-general.php:49
 msgid "Section"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:53
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:26
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:104
+#: includes/settings/class-alg-wc-mac-settings-general.php:69
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:33
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:110
 msgid "Tabs"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:54
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:99
+#: includes/settings/class-alg-wc-mac-settings-general.php:73
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:105
 msgid "Adds custom tabs to the \"My account\" page."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:69
+#: includes/settings/class-alg-wc-mac-settings-general.php:91
 msgid "Advanced Options"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:74
+#: includes/settings/class-alg-wc-mac-settings-general.php:96
 msgid "Load shortcodes"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:75
+#: includes/settings/class-alg-wc-mac-settings-general.php:97
 msgid "Enable"
 msgstr ""
 
 #. Translators: %s: Shortcode list.
-#: includes/settings/class-alg-wc-mac-settings-general.php:78
+#: includes/settings/class-alg-wc-mac-settings-general.php:100
 msgid "Will load plugin shortcodes, e.g., %s, etc."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:89
+#: includes/settings/class-alg-wc-mac-settings-general.php:114
 msgid "Load \"Font Awesome\""
 msgstr ""
 
 #. Translators: %s: Version.
-#: includes/settings/class-alg-wc-mac-settings-general.php:92
+#: includes/settings/class-alg-wc-mac-settings-general.php:117
 msgid "Load (%s)"
 msgstr ""
 
 #. Translators: %s: Site link.
-#: includes/settings/class-alg-wc-mac-settings-general.php:98
+#: includes/settings/class-alg-wc-mac-settings-general.php:123
 msgid "Will load \"%s\" library on the \"My account\" page."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-general.php:101
+#: includes/settings/class-alg-wc-mac-settings-general.php:126
 msgid "Only mark this if you are not loading \"Font Awesome\" anywhere else. \"Font Awesome\" is responsible for creating icons."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-section.php:69
+#: includes/settings/class-alg-wc-mac-settings-section.php:85
 msgid "New settings fields will be displayed if you change this option and \"Save changes\"."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:76
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:81
 msgid "Select all"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:79
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:85
 msgid "Deselect all"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:98
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:104
 msgid "Custom Tabs Options"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:111
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:117
 msgid "Total tabs"
 msgstr ""
 
 #. Translators: %s: Tab ID.
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:138
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:148
 msgid "Enable tab %s"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:148
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:158
 msgid "Can not be empty."
 msgstr ""
 
 #. Translators: %s: Shortcode example.
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:151
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:169
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:189
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:201
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:222
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:161
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:179
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:199
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:211
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:232
 msgid "You can use shortcodes here, e.g.: %s."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:164
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:174
 msgid "ID"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:166
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:176
 msgid "If empty, then it will automatically generated from the title."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:178
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:188
 msgid "Icon"
 msgstr ""
 
 #. Translators: %1$s: Icon code example, %2$s: Site link.
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:181
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:191
 msgid "You need to enter icon code here, e.g., %1$s. Icon codes are available on %2$s site."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:186
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:196
 msgid "Will use the default icon if empty."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:210
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:220
 msgid "Position"
 msgstr ""
 
 #. Translators: %1$s: Tab ID example, %2$s: Tab ID example.
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:214
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:224
 msgid "Enter tab ID here. E.g.: %1$s or %2$s. Custom tab will be added right after it."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:218
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:228
 msgid "Leave empty to add to the last position."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:230
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:240
 msgid "Visibility"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:236
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:246
 msgid "All user roles"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:237
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:247
 msgid "Exclude selected user roles"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:238
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:248
 msgid "Require selected user roles"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:242
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:252
 msgid "User roles."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:242
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:262
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:252
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:272
 msgid "Ignored if empty."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:256
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:266
 msgid "All users"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:257
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:267
 msgid "Exclude selected users"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:258
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:268
 msgid "Require selected users"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings-tabs.php:262
+#: includes/settings/class-alg-wc-mac-settings-tabs.php:272
 msgid "Users."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings.php:26
+#: includes/settings/class-alg-wc-mac-settings.php:33
 msgid "My Account Customizer"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings.php:49
+#: includes/settings/class-alg-wc-mac-settings.php:56
 msgid "Reset Settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings.php:54
+#: includes/settings/class-alg-wc-mac-settings.php:61
 msgid "Reset section settings"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings.php:55
+#: includes/settings/class-alg-wc-mac-settings.php:62
 msgid "Reset"
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings.php:56
+#: includes/settings/class-alg-wc-mac-settings.php:63
 msgid "Check the box and save changes to reset."
 msgstr ""
 
-#: includes/settings/class-alg-wc-mac-settings.php:100
+#: includes/settings/class-alg-wc-mac-settings.php:107
 msgid "Your settings have been reset."
 msgstr ""
